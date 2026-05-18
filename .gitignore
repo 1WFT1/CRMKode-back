@@ -1,0 +1,47 @@
+# VS Code
+.vscode/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.cache
+*.bak
+
+# Build output
+/bin/
+/obj/
+/out/
+/publish/
+
+# Dependencies
+/packages/
+
+# User secrets
+secrets.json
+
+# Logs
+*.log
+logs/
+
+# Database
+*.db
+*.mdf
+*.ldf
+
+# Environment files
+.env
+.env.local
+.env.production
+
+# IDE
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Migration backups
+*.sql
