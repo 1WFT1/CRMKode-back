@@ -1,0 +1,858 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\user\\source\\repos\\CRMKode\\CRMKode-backend\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CCFA5EDB-4CAF-4F62-BF42-E3AB22750B8B}|CRMKode.csproj|c:\\users\\user\\source\\repos\\crmkode\\crmkode-backend\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCFA5EDB-4CAF-4F62-BF42-E3AB22750B8B}|CRMKode.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCFA5EDB-4CAF-4F62-BF42-E3AB22750B8B}|CRMKode.csproj|c:\\users\\user\\source\\repos\\crmkode\\crmkode-backend\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{CCFA5EDB-4CAF-4F62-BF42-E3AB22750B8B}|CRMKode.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCFA5EDB-4CAF-4F62-BF42-E3AB22750B8B}|CRMKode.csproj|c:\\users\\user\\source\\repos\\crmkode\\crmkode-backend\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{CCFA5EDB-4CAF-4F62-BF42-E3AB22750B8B}|CRMKode.csproj|solutionrelative:appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCFA5EDB-4CAF-4F62-BF42-E3AB22750B8B}|CRMKode.csproj|c:\\users\\user\\source\\repos\\crmkode\\crmkode-backend\\models\\dealstatushistory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCFA5EDB-4CAF-4F62-BF42-E3AB22750B8B}|CRMKode.csproj|solutionrelative:models\\dealstatushistory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCFA5EDB-4CAF-4F62-BF42-E3AB22750B8B}|CRMKode.csproj|c:\\users\\user\\source\\repos\\crmkode\\crmkode-backend\\services\\emailparserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCFA5EDB-4CAF-4F62-BF42-E3AB22750B8B}|CRMKode.csproj|solutionrelative:services\\emailparserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCFA5EDB-4CAF-4F62-BF42-E3AB22750B8B}|CRMKode.csproj|c:\\users\\user\\source\\repos\\crmkode\\crmkode-backend\\services\\emailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCFA5EDB-4CAF-4F62-BF42-E3AB22750B8B}|CRMKode.csproj|solutionrelative:services\\emailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCFA5EDB-4CAF-4F62-BF42-E3AB22750B8B}|CRMKode.csproj|c:\\users\\user\\source\\repos\\crmkode\\crmkode-backend\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCFA5EDB-4CAF-4F62-BF42-E3AB22750B8B}|CRMKode.csproj|solutionrelative:controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCFA5EDB-4CAF-4F62-BF42-E3AB22750B8B}|CRMKode.csproj|c:\\users\\user\\source\\repos\\crmkode\\crmkode-backend\\services\\followupservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCFA5EDB-4CAF-4F62-BF42-E3AB22750B8B}|CRMKode.csproj|solutionrelative:services\\followupservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCFA5EDB-4CAF-4F62-BF42-E3AB22750B8B}|CRMKode.csproj|c:\\users\\user\\source\\repos\\crmkode\\crmkode-backend\\helpers\\jwthelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCFA5EDB-4CAF-4F62-BF42-E3AB22750B8B}|CRMKode.csproj|solutionrelative:helpers\\jwthelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCFA5EDB-4CAF-4F62-BF42-E3AB22750B8B}|CRMKode.csproj|c:\\users\\user\\source\\repos\\crmkode\\crmkode-backend\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCFA5EDB-4CAF-4F62-BF42-E3AB22750B8B}|CRMKode.csproj|solutionrelative:controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCFA5EDB-4CAF-4F62-BF42-E3AB22750B8B}|CRMKode.csproj|c:\\users\\user\\source\\repos\\crmkode\\crmkode-backend\\controllers\\dealscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCFA5EDB-4CAF-4F62-BF42-E3AB22750B8B}|CRMKode.csproj|solutionrelative:controllers\\dealscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCFA5EDB-4CAF-4F62-BF42-E3AB22750B8B}|CRMKode.csproj|c:\\users\\user\\source\\repos\\crmkode\\crmkode-backend\\controllers\\emailsettingscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCFA5EDB-4CAF-4F62-BF42-E3AB22750B8B}|CRMKode.csproj|solutionrelative:controllers\\emailsettingscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCFA5EDB-4CAF-4F62-BF42-E3AB22750B8B}|CRMKode.csproj|c:\\users\\user\\source\\repos\\crmkode\\crmkode-backend\\controllers\\taskscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCFA5EDB-4CAF-4F62-BF42-E3AB22750B8B}|CRMKode.csproj|solutionrelative:controllers\\taskscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCFA5EDB-4CAF-4F62-BF42-E3AB22750B8B}|CRMKode.csproj|c:\\users\\user\\source\\repos\\crmkode\\crmkode-backend\\controllers\\statusescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCFA5EDB-4CAF-4F62-BF42-E3AB22750B8B}|CRMKode.csproj|solutionrelative:controllers\\statusescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCFA5EDB-4CAF-4F62-BF42-E3AB22750B8B}|CRMKode.csproj|c:\\users\\user\\source\\repos\\crmkode\\crmkode-backend\\controllers\\settingscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCFA5EDB-4CAF-4F62-BF42-E3AB22750B8B}|CRMKode.csproj|solutionrelative:controllers\\settingscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCFA5EDB-4CAF-4F62-BF42-E3AB22750B8B}|CRMKode.csproj|c:\\users\\user\\source\\repos\\crmkode\\crmkode-backend\\controllers\\meetingscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCFA5EDB-4CAF-4F62-BF42-E3AB22750B8B}|CRMKode.csproj|solutionrelative:controllers\\meetingscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCFA5EDB-4CAF-4F62-BF42-E3AB22750B8B}|CRMKode.csproj|c:\\users\\user\\source\\repos\\crmkode\\crmkode-backend\\models\\auditlog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCFA5EDB-4CAF-4F62-BF42-E3AB22750B8B}|CRMKode.csproj|solutionrelative:models\\auditlog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCFA5EDB-4CAF-4F62-BF42-E3AB22750B8B}|CRMKode.csproj|c:\\users\\user\\source\\repos\\crmkode\\crmkode-backend\\services\\dealservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCFA5EDB-4CAF-4F62-BF42-E3AB22750B8B}|CRMKode.csproj|solutionrelative:services\\dealservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCFA5EDB-4CAF-4F62-BF42-E3AB22750B8B}|CRMKode.csproj|c:\\users\\user\\source\\repos\\crmkode\\crmkode-backend\\services\\encryptionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCFA5EDB-4CAF-4F62-BF42-E3AB22750B8B}|CRMKode.csproj|solutionrelative:services\\encryptionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCFA5EDB-4CAF-4F62-BF42-E3AB22750B8B}|CRMKode.csproj|c:\\users\\user\\source\\repos\\crmkode\\crmkode-backend\\controllers\\clientscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCFA5EDB-4CAF-4F62-BF42-E3AB22750B8B}|CRMKode.csproj|solutionrelative:controllers\\clientscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCFA5EDB-4CAF-4F62-BF42-E3AB22750B8B}|CRMKode.csproj|c:\\users\\user\\source\\repos\\crmkode\\crmkode-backend\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCFA5EDB-4CAF-4F62-BF42-E3AB22750B8B}|CRMKode.csproj|solutionrelative:services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCFA5EDB-4CAF-4F62-BF42-E3AB22750B8B}|CRMKode.csproj|c:\\users\\user\\source\\repos\\crmkode\\crmkode-backend\\services\\auditservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCFA5EDB-4CAF-4F62-BF42-E3AB22750B8B}|CRMKode.csproj|solutionrelative:services\\auditservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCFA5EDB-4CAF-4F62-BF42-E3AB22750B8B}|CRMKode.csproj|c:\\users\\user\\source\\repos\\crmkode\\crmkode-backend\\controllers\\documentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCFA5EDB-4CAF-4F62-BF42-E3AB22750B8B}|CRMKode.csproj|solutionrelative:controllers\\documentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCFA5EDB-4CAF-4F62-BF42-E3AB22750B8B}|CRMKode.csproj|c:\\users\\user\\source\\repos\\crmkode\\crmkode-backend\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCFA5EDB-4CAF-4F62-BF42-E3AB22750B8B}|CRMKode.csproj|solutionrelative:data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCFA5EDB-4CAF-4F62-BF42-E3AB22750B8B}|CRMKode.csproj|c:\\users\\user\\source\\repos\\crmkode\\crmkode-backend\\models\\emailsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCFA5EDB-4CAF-4F62-BF42-E3AB22750B8B}|CRMKode.csproj|solutionrelative:models\\emailsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCFA5EDB-4CAF-4F62-BF42-E3AB22750B8B}|CRMKode.csproj|c:\\users\\user\\source\\repos\\crmkode\\crmkode-backend\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCFA5EDB-4CAF-4F62-BF42-E3AB22750B8B}|CRMKode.csproj|solutionrelative:controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCFA5EDB-4CAF-4F62-BF42-E3AB22750B8B}|CRMKode.csproj|c:\\users\\user\\source\\repos\\crmkode\\crmkode-backend\\services\\reminderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCFA5EDB-4CAF-4F62-BF42-E3AB22750B8B}|CRMKode.csproj|solutionrelative:services\\reminderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCFA5EDB-4CAF-4F62-BF42-E3AB22750B8B}|CRMKode.csproj|c:\\users\\user\\source\\repos\\crmkode\\crmkode-backend\\dtos\\dealdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCFA5EDB-4CAF-4F62-BF42-E3AB22750B8B}|CRMKode.csproj|solutionrelative:dtos\\dealdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCFA5EDB-4CAF-4F62-BF42-E3AB22750B8B}|CRMKode.csproj|c:\\users\\user\\source\\repos\\crmkode\\crmkode-backend\\models\\emailmessage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCFA5EDB-4CAF-4F62-BF42-E3AB22750B8B}|CRMKode.csproj|solutionrelative:models\\emailmessage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCFA5EDB-4CAF-4F62-BF42-E3AB22750B8B}|CRMKode.csproj|c:\\users\\user\\source\\repos\\crmkode\\crmkode-backend\\models\\meeting.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCFA5EDB-4CAF-4F62-BF42-E3AB22750B8B}|CRMKode.csproj|solutionrelative:models\\meeting.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCFA5EDB-4CAF-4F62-BF42-E3AB22750B8B}|CRMKode.csproj|c:\\users\\user\\source\\repos\\crmkode\\crmkode-backend\\models\\meetingparticipant.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCFA5EDB-4CAF-4F62-BF42-E3AB22750B8B}|CRMKode.csproj|solutionrelative:models\\meetingparticipant.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCFA5EDB-4CAF-4F62-BF42-E3AB22750B8B}|CRMKode.csproj|c:\\users\\user\\source\\repos\\crmkode\\crmkode-backend\\dtos\\auditlogdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCFA5EDB-4CAF-4F62-BF42-E3AB22750B8B}|CRMKode.csproj|solutionrelative:dtos\\auditlogdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCFA5EDB-4CAF-4F62-BF42-E3AB22750B8B}|CRMKode.csproj|c:\\users\\user\\source\\repos\\crmkode\\crmkode-backend\\dtos\\authdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCFA5EDB-4CAF-4F62-BF42-E3AB22750B8B}|CRMKode.csproj|solutionrelative:dtos\\authdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCFA5EDB-4CAF-4F62-BF42-E3AB22750B8B}|CRMKode.csproj|c:\\users\\user\\source\\repos\\crmkode\\crmkode-backend\\dtos\\clientdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCFA5EDB-4CAF-4F62-BF42-E3AB22750B8B}|CRMKode.csproj|solutionrelative:dtos\\clientdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCFA5EDB-4CAF-4F62-BF42-E3AB22750B8B}|CRMKode.csproj|c:\\users\\user\\source\\repos\\crmkode\\crmkode-backend\\dtos\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCFA5EDB-4CAF-4F62-BF42-E3AB22750B8B}|CRMKode.csproj|solutionrelative:dtos\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCFA5EDB-4CAF-4F62-BF42-E3AB22750B8B}|CRMKode.csproj|c:\\users\\user\\source\\repos\\crmkode\\crmkode-backend\\dtos\\statusdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCFA5EDB-4CAF-4F62-BF42-E3AB22750B8B}|CRMKode.csproj|solutionrelative:dtos\\statusdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCFA5EDB-4CAF-4F62-BF42-E3AB22750B8B}|CRMKode.csproj|c:\\users\\user\\source\\repos\\crmkode\\crmkode-backend\\dtos\\paginationdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCFA5EDB-4CAF-4F62-BF42-E3AB22750B8B}|CRMKode.csproj|solutionrelative:dtos\\paginationdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCFA5EDB-4CAF-4F62-BF42-E3AB22750B8B}|CRMKode.csproj|c:\\users\\user\\source\\repos\\crmkode\\crmkode-backend\\dtos\\meetingdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCFA5EDB-4CAF-4F62-BF42-E3AB22750B8B}|CRMKode.csproj|solutionrelative:dtos\\meetingdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCFA5EDB-4CAF-4F62-BF42-E3AB22750B8B}|CRMKode.csproj|c:\\users\\user\\source\\repos\\crmkode\\crmkode-backend\\dtos\\followuptaskdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCFA5EDB-4CAF-4F62-BF42-E3AB22750B8B}|CRMKode.csproj|solutionrelative:dtos\\followuptaskdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCFA5EDB-4CAF-4F62-BF42-E3AB22750B8B}|CRMKode.csproj|c:\\users\\user\\source\\repos\\crmkode\\crmkode-backend\\dtos\\emaildto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCFA5EDB-4CAF-4F62-BF42-E3AB22750B8B}|CRMKode.csproj|solutionrelative:dtos\\emaildto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCFA5EDB-4CAF-4F62-BF42-E3AB22750B8B}|CRMKode.csproj|c:\\users\\user\\source\\repos\\crmkode\\crmkode-backend\\dtos\\documentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCFA5EDB-4CAF-4F62-BF42-E3AB22750B8B}|CRMKode.csproj|solutionrelative:dtos\\documentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCFA5EDB-4CAF-4F62-BF42-E3AB22750B8B}|CRMKode.csproj|c:\\users\\user\\source\\repos\\crmkode\\crmkode-backend\\dtos\\analyticsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCFA5EDB-4CAF-4F62-BF42-E3AB22750B8B}|CRMKode.csproj|solutionrelative:dtos\\analyticsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCFA5EDB-4CAF-4F62-BF42-E3AB22750B8B}|CRMKode.csproj|c:\\users\\user\\source\\repos\\crmkode\\crmkode-backend\\models\\client.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCFA5EDB-4CAF-4F62-BF42-E3AB22750B8B}|CRMKode.csproj|solutionrelative:models\\client.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCFA5EDB-4CAF-4F62-BF42-E3AB22750B8B}|CRMKode.csproj|c:\\users\\user\\source\\repos\\crmkode\\crmkode-backend\\models\\status.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCFA5EDB-4CAF-4F62-BF42-E3AB22750B8B}|CRMKode.csproj|solutionrelative:models\\status.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCFA5EDB-4CAF-4F62-BF42-E3AB22750B8B}|CRMKode.csproj|c:\\users\\user\\source\\repos\\crmkode\\crmkode-backend\\models\\document.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCFA5EDB-4CAF-4F62-BF42-E3AB22750B8B}|CRMKode.csproj|solutionrelative:models\\document.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCFA5EDB-4CAF-4F62-BF42-E3AB22750B8B}|CRMKode.csproj|c:\\users\\user\\source\\repos\\crmkode\\crmkode-backend\\models\\followuptask.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCFA5EDB-4CAF-4F62-BF42-E3AB22750B8B}|CRMKode.csproj|solutionrelative:models\\followuptask.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCFA5EDB-4CAF-4F62-BF42-E3AB22750B8B}|CRMKode.csproj|c:\\users\\user\\source\\repos\\crmkode\\crmkode-backend\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCFA5EDB-4CAF-4F62-BF42-E3AB22750B8B}|CRMKode.csproj|solutionrelative:models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCFA5EDB-4CAF-4F62-BF42-E3AB22750B8B}|CRMKode.csproj|c:\\users\\user\\source\\repos\\crmkode\\crmkode-backend\\models\\deal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCFA5EDB-4CAF-4F62-BF42-E3AB22750B8B}|CRMKode.csproj|solutionrelative:models\\deal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCFA5EDB-4CAF-4F62-BF42-E3AB22750B8B}|CRMKode.csproj|c:\\users\\user\\source\\repos\\crmkode\\crmkode-backend\\data\\dbinitializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCFA5EDB-4CAF-4F62-BF42-E3AB22750B8B}|CRMKode.csproj|solutionrelative:data\\dbinitializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCFA5EDB-4CAF-4F62-BF42-E3AB22750B8B}|CRMKode.csproj|c:\\users\\user\\source\\repos\\crmkode\\crmkode-backend\\crmkode.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{CCFA5EDB-4CAF-4F62-BF42-E3AB22750B8B}|CRMKode.csproj|solutionrelative:crmkode.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 14,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{4a9b7e51-aa16-11d0-a8c5-00a0c921a4d2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "JwtHelper.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\CRMKode\\CRMKode-backend\\Helpers\\JwtHelper.cs",
+              "RelativeDocumentMoniker": "Helpers\\JwtHelper.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\CRMKode\\CRMKode-backend\\Helpers\\JwtHelper.cs",
+              "RelativeToolTip": "Helpers\\JwtHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-05T14:18:38.786Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "FollowUpService.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\CRMKode\\CRMKode-backend\\Services\\FollowUpService.cs",
+              "RelativeDocumentMoniker": "Services\\FollowUpService.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\CRMKode\\CRMKode-backend\\Services\\FollowUpService.cs",
+              "RelativeToolTip": "Services\\FollowUpService.cs",
+              "ViewState": "AgIAAGQAAAAAAAAAAAAMwIQAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-05T14:19:40.516Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "EmailParserService.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\CRMKode\\CRMKode-backend\\Services\\EmailParserService.cs",
+              "RelativeDocumentMoniker": "Services\\EmailParserService.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\CRMKode\\CRMKode-backend\\Services\\EmailParserService.cs",
+              "RelativeToolTip": "Services\\EmailParserService.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAADoAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T19:01:10.008Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "EmailService.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\CRMKode\\CRMKode-backend\\Services\\EmailService.cs",
+              "RelativeDocumentMoniker": "Services\\EmailService.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\CRMKode\\CRMKode-backend\\Services\\EmailService.cs",
+              "RelativeToolTip": "Services\\EmailService.cs",
+              "ViewState": "AgIAADcAAAAAAAAAAAAAwIgAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T17:43:39.723Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DealStatusHistory.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\CRMKode\\CRMKode-backend\\Models\\DealStatusHistory.cs",
+              "RelativeDocumentMoniker": "Models\\DealStatusHistory.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\CRMKode\\CRMKode-backend\\Models\\DealStatusHistory.cs",
+              "RelativeToolTip": "Models\\DealStatusHistory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-05T13:08:47.553Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\CRMKode\\CRMKode-backend\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\CRMKode\\CRMKode-backend\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAYwDwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-05T13:14:09.057Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\CRMKode\\CRMKode-backend\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\CRMKode\\CRMKode-backend\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-05T12:57:46.431Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\CRMKode\\CRMKode-backend\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "appsettings.Development.json",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\CRMKode\\CRMKode-backend\\appsettings.Development.json",
+              "RelativeToolTip": "appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-05T13:18:31.285Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "EmailSettingsController.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\CRMKode\\CRMKode-backend\\Controllers\\EmailSettingsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\EmailSettingsController.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\CRMKode\\CRMKode-backend\\Controllers\\EmailSettingsController.cs",
+              "RelativeToolTip": "Controllers\\EmailSettingsController.cs",
+              "ViewState": "AgIAAIkAAAAAAAAAAAAQwJsAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T19:02:09.688Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "DealsController.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\CRMKode\\CRMKode-backend\\Controllers\\DealsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\DealsController.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\CRMKode\\CRMKode-backend\\Controllers\\DealsController.cs",
+              "RelativeToolTip": "Controllers\\DealsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-05T14:20:36Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AdminController.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\CRMKode\\CRMKode-backend\\Controllers\\AdminController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AdminController.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\CRMKode\\CRMKode-backend\\Controllers\\AdminController.cs",
+              "RelativeToolTip": "Controllers\\AdminController.cs",
+              "ViewState": "AgIAAA8BAAAAAAAAAAAuwCMBAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T16:36:53.614Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "TasksController.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\CRMKode\\CRMKode-backend\\Controllers\\TasksController.cs",
+              "RelativeDocumentMoniker": "Controllers\\TasksController.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\CRMKode\\CRMKode-backend\\Controllers\\TasksController.cs",
+              "RelativeToolTip": "Controllers\\TasksController.cs",
+              "ViewState": "AgIAAGAAAAAAAAAAAAAAAH4AAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-05T14:20:48.42Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "StatusesController.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\CRMKode\\CRMKode-backend\\Controllers\\StatusesController.cs",
+              "RelativeDocumentMoniker": "Controllers\\StatusesController.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\CRMKode\\CRMKode-backend\\Controllers\\StatusesController.cs",
+              "RelativeToolTip": "Controllers\\StatusesController.cs",
+              "ViewState": "AgIAAFAAAAAAAAAAAAAgwGkAAABQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T18:11:22.449Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "SettingsController.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\CRMKode\\CRMKode-backend\\Controllers\\SettingsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\SettingsController.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\CRMKode\\CRMKode-backend\\Controllers\\SettingsController.cs",
+              "RelativeToolTip": "Controllers\\SettingsController.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAAAEoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T18:11:43.305Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\CRMKode\\CRMKode-backend\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\CRMKode\\CRMKode-backend\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "Controllers\\AuthController.cs",
+              "ViewState": "AgIAAHIAAAAAAAAAAAAAwJAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-05T14:20:23.579Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "MeetingsController.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\CRMKode\\CRMKode-backend\\Controllers\\MeetingsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\MeetingsController.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\CRMKode\\CRMKode-backend\\Controllers\\MeetingsController.cs",
+              "RelativeToolTip": "Controllers\\MeetingsController.cs",
+              "ViewState": "AgIAADEBAAAAAAAAAAAAANwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-06T14:12:32.882Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "AuditLog.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\CRMKode\\CRMKode-backend\\Models\\AuditLog.cs",
+              "RelativeDocumentMoniker": "Models\\AuditLog.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\CRMKode\\CRMKode-backend\\Models\\AuditLog.cs",
+              "RelativeToolTip": "Models\\AuditLog.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAYwCkAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-05T13:10:48.597Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "DealService.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\CRMKode\\CRMKode-backend\\Services\\DealService.cs",
+              "RelativeDocumentMoniker": "Services\\DealService.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\CRMKode\\CRMKode-backend\\Services\\DealService.cs",
+              "RelativeToolTip": "Services\\DealService.cs",
+              "ViewState": "AgIAAL8AAAAAAAAAAADwv84AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-05T14:19:08.524Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "EncryptionService.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\CRMKode\\CRMKode-backend\\Services\\EncryptionService.cs",
+              "RelativeDocumentMoniker": "Services\\EncryptionService.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\CRMKode\\CRMKode-backend\\Services\\EncryptionService.cs",
+              "RelativeToolTip": "Services\\EncryptionService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T10:20:47Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\CRMKode\\CRMKode-backend\\Services\\AuthService.cs",
+              "RelativeDocumentMoniker": "Services\\AuthService.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\CRMKode\\CRMKode-backend\\Services\\AuthService.cs",
+              "RelativeToolTip": "Services\\AuthService.cs",
+              "ViewState": "AgIAADgAAAAAAAAAAAAAwHIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-05T14:18:55.287Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "ClientsController.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\CRMKode\\CRMKode-backend\\Controllers\\ClientsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ClientsController.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\CRMKode\\CRMKode-backend\\Controllers\\ClientsController.cs",
+              "RelativeToolTip": "Controllers\\ClientsController.cs",
+              "ViewState": "AgIAAFwAAAAAAAAAAAAswF4AAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-05T20:12:10.154Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "AuditService.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\CRMKode\\CRMKode-backend\\Services\\AuditService.cs",
+              "RelativeDocumentMoniker": "Services\\AuditService.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\CRMKode\\CRMKode-backend\\Services\\AuditService.cs",
+              "RelativeToolTip": "Services\\AuditService.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAAAGQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-05T14:20:06.813Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "DocumentsController.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\CRMKode\\CRMKode-backend\\Controllers\\DocumentsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\DocumentsController.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\CRMKode\\CRMKode-backend\\Controllers\\DocumentsController.cs",
+              "RelativeToolTip": "Controllers\\DocumentsController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAACYAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-07T23:56:32.724Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\CRMKode\\CRMKode-backend\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\CRMKode\\CRMKode-backend\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-05T13:11:16.499Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "EmailSettings.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\CRMKode\\CRMKode-backend\\Models\\EmailSettings.cs",
+              "RelativeDocumentMoniker": "Models\\EmailSettings.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\CRMKode\\CRMKode-backend\\Models\\EmailSettings.cs",
+              "RelativeToolTip": "Models\\EmailSettings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T19:01:57.65Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "UsersController.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\CRMKode\\CRMKode-backend\\Controllers\\UsersController.cs",
+              "RelativeDocumentMoniker": "Controllers\\UsersController.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\CRMKode\\CRMKode-backend\\Controllers\\UsersController.cs",
+              "RelativeToolTip": "Controllers\\UsersController.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAIwE4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-06T14:15:23.416Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "DealDto.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\CRMKode\\CRMKode-backend\\DTOs\\DealDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\DealDto.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\CRMKode\\CRMKode-backend\\DTOs\\DealDto.cs",
+              "RelativeToolTip": "DTOs\\DealDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC8AAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-05T14:16:02.469Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "ReminderService.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\CRMKode\\CRMKode-backend\\Services\\ReminderService.cs",
+              "RelativeDocumentMoniker": "Services\\ReminderService.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\CRMKode\\CRMKode-backend\\Services\\ReminderService.cs",
+              "RelativeToolTip": "Services\\ReminderService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T11:39:04.673Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "EmailMessage.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\CRMKode\\CRMKode-backend\\Models\\EmailMessage.cs",
+              "RelativeDocumentMoniker": "Models\\EmailMessage.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\CRMKode\\CRMKode-backend\\Models\\EmailMessage.cs",
+              "RelativeToolTip": "Models\\EmailMessage.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAcwDcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-05T13:10:30.516Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Meeting.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\CRMKode\\CRMKode-backend\\Models\\Meeting.cs",
+              "RelativeDocumentMoniker": "Models\\Meeting.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\CRMKode\\CRMKode-backend\\Models\\Meeting.cs",
+              "RelativeToolTip": "Models\\Meeting.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAACUAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-05T13:09:02.236Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "MeetingParticipant.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\CRMKode\\CRMKode-backend\\Models\\MeetingParticipant.cs",
+              "RelativeDocumentMoniker": "Models\\MeetingParticipant.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\CRMKode\\CRMKode-backend\\Models\\MeetingParticipant.cs",
+              "RelativeToolTip": "Models\\MeetingParticipant.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-05T13:09:24.273Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "ClientDto.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\CRMKode\\CRMKode-backend\\DTOs\\ClientDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\ClientDto.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\CRMKode\\CRMKode-backend\\DTOs\\ClientDto.cs",
+              "RelativeToolTip": "DTOs\\ClientDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACkAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-05T14:15:39.726Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "AuthDto.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\CRMKode\\CRMKode-backend\\DTOs\\AuthDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\AuthDto.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\CRMKode\\CRMKode-backend\\DTOs\\AuthDto.cs",
+              "RelativeToolTip": "DTOs\\AuthDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-05T14:14:58.697Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "AuditLogDto.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\CRMKode\\CRMKode-backend\\DTOs\\AuditLogDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\AuditLogDto.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\CRMKode\\CRMKode-backend\\DTOs\\AuditLogDto.cs",
+              "RelativeToolTip": "DTOs\\AuditLogDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-05T14:17:30.712Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "PaginationDto.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\CRMKode\\CRMKode-backend\\DTOs\\PaginationDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\PaginationDto.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\CRMKode\\CRMKode-backend\\DTOs\\PaginationDto.cs",
+              "RelativeToolTip": "DTOs\\PaginationDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-05T14:17:40.755Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "MeetingDto.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\CRMKode\\CRMKode-backend\\DTOs\\MeetingDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\MeetingDto.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\CRMKode\\CRMKode-backend\\DTOs\\MeetingDto.cs",
+              "RelativeToolTip": "DTOs\\MeetingDto.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAIwCcAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-05T14:16:13.835Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "FollowUpTaskDto.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\CRMKode\\CRMKode-backend\\DTOs\\FollowUpTaskDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\FollowUpTaskDto.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\CRMKode\\CRMKode-backend\\DTOs\\FollowUpTaskDto.cs",
+              "RelativeToolTip": "DTOs\\FollowUpTaskDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-07T21:23:19.425Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "EmailDto.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\CRMKode\\CRMKode-backend\\DTOs\\EmailDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\EmailDto.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\CRMKode\\CRMKode-backend\\DTOs\\EmailDto.cs",
+              "RelativeToolTip": "DTOs\\EmailDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-05T14:16:57.126Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "StatusDto.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\CRMKode\\CRMKode-backend\\DTOs\\StatusDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\StatusDto.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\CRMKode\\CRMKode-backend\\DTOs\\StatusDto.cs",
+              "RelativeToolTip": "DTOs\\StatusDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-05T14:15:52.104Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "UserDto.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\CRMKode\\CRMKode-backend\\DTOs\\UserDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\UserDto.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\CRMKode\\CRMKode-backend\\DTOs\\UserDto.cs",
+              "RelativeToolTip": "DTOs\\UserDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-05T14:15:19.199Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "DocumentDto.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\CRMKode\\CRMKode-backend\\DTOs\\DocumentDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\DocumentDto.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\CRMKode\\CRMKode-backend\\DTOs\\DocumentDto.cs",
+              "RelativeToolTip": "DTOs\\DocumentDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-05T14:16:39.503Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "AnalyticsDto.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\CRMKode\\CRMKode-backend\\DTOs\\AnalyticsDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\AnalyticsDto.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\CRMKode\\CRMKode-backend\\DTOs\\AnalyticsDto.cs",
+              "RelativeToolTip": "DTOs\\AnalyticsDto.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAkwD0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-05T14:17:16.207Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "Client.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\CRMKode\\CRMKode-backend\\Models\\Client.cs",
+              "RelativeDocumentMoniker": "Models\\Client.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\CRMKode\\CRMKode-backend\\Models\\Client.cs",
+              "RelativeToolTip": "Models\\Client.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAYwEAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-05T13:07:09.502Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "Status.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\CRMKode\\CRMKode-backend\\Models\\Status.cs",
+              "RelativeDocumentMoniker": "Models\\Status.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\CRMKode\\CRMKode-backend\\Models\\Status.cs",
+              "RelativeToolTip": "Models\\Status.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-05T13:07:44.136Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "FollowUpTask.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\CRMKode\\CRMKode-backend\\Models\\FollowUpTask.cs",
+              "RelativeDocumentMoniker": "Models\\FollowUpTask.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\CRMKode\\CRMKode-backend\\Models\\FollowUpTask.cs",
+              "RelativeToolTip": "Models\\FollowUpTask.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-05T13:09:45.431Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "Document.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\CRMKode\\CRMKode-backend\\Models\\Document.cs",
+              "RelativeDocumentMoniker": "Models\\Document.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\CRMKode\\CRMKode-backend\\Models\\Document.cs",
+              "RelativeToolTip": "Models\\Document.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-05T13:10:09.069Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\CRMKode\\CRMKode-backend\\Models\\User.cs",
+              "RelativeDocumentMoniker": "Models\\User.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\CRMKode\\CRMKode-backend\\Models\\User.cs",
+              "RelativeToolTip": "Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-05T13:02:54.847Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "Deal.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\CRMKode\\CRMKode-backend\\Models\\Deal.cs",
+              "RelativeDocumentMoniker": "Models\\Deal.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\CRMKode\\CRMKode-backend\\Models\\Deal.cs",
+              "RelativeToolTip": "Models\\Deal.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAYwEEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-05T13:08:11.315Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "DbInitializer.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\CRMKode\\CRMKode-backend\\Data\\DbInitializer.cs",
+              "RelativeDocumentMoniker": "Data\\DbInitializer.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\CRMKode\\CRMKode-backend\\Data\\DbInitializer.cs",
+              "RelativeToolTip": "Data\\DbInitializer.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAiwDAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-05T14:21:36.774Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "CRMKode.http",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\CRMKode\\CRMKode-backend\\CRMKode.http",
+              "RelativeDocumentMoniker": "CRMKode.http",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\CRMKode\\CRMKode-backend\\CRMKode.http",
+              "RelativeToolTip": "CRMKode.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2026-05-05T14:21:18.825Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

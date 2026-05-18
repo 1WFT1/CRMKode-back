@@ -1,0 +1,6 @@
+@CRMCode_HostAddress = http://localhost:5178
+
+GET {{CRMCode_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
