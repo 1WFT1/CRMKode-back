@@ -39,6 +39,7 @@
         public decimal? PlannedAmount { get; set; }
         public int? ManagerId { get; set; }
         public string? Comment { get; set; }
+        public decimal? ActualAmount { get; set; }
     }
 
     public class ChangeDealStatusDto

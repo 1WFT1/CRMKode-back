@@ -75,8 +75,6 @@ namespace CRMKode.Services
                 {
                     _logger.LogError(ex, "Error in email parsing cycle");
                 }
-
-                // Ждём 5 минут
                 await Task.Delay(TimeSpan.FromMinutes(5), stoppingToken);
             }
         }
@@ -93,8 +91,6 @@ namespace CRMKode.Services
                 _logger.LogDebug("Email settings not configured, skipping parsing");
                 return;
             }
-
-            // Дешифруем пароль
             string decryptedPassword = encryptionService.Decrypt(settings.Password);
 
             if (string.IsNullOrEmpty(decryptedPassword))
@@ -122,7 +118,7 @@ namespace CRMKode.Services
                     try
                     {
                         var message = await inbox.GetMessageAsync(uid);
-                        await ProcessMessageAsync(context, message);  // ← ТОЛЬКО 2 аргумента
+                        await ProcessMessageAsync(context, message);
                         await inbox.AddFlagsAsync(uid, MessageFlags.Seen, true);
                         _logger.LogInformation("Processed email {Uid}", uid);
                     }

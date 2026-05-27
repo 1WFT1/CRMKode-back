@@ -114,6 +114,9 @@ namespace CRMKode.Services
             if (!string.IsNullOrEmpty(dto.Comment))
                 deal.Comment = dto.Comment;
 
+            if (dto.ActualAmount.HasValue)
+                deal.ActualAmount = dto.ActualAmount;
+
             deal.UpdatedAt = DateTime.UtcNow;
 
             await _context.SaveChangesAsync();

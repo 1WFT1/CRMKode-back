@@ -107,23 +107,46 @@ namespace CRMKode.Controllers
         [HttpPut("{id}")]
         public async Task<IActionResult> UpdateClient(int id, [FromBody] UpdateClientDto request)
         {
-            var client = await _context.Clients.FindAsync(id);
-            if (client == null)
-                return NotFound();
+            try
+            {
+                Console.WriteLine($"UpdateClient {id} called");
+                Console.WriteLine($"Data: FullName={request.FullName}, Type={request.Type}, Inn={request.Inn}");
 
-            client.FullName = request.FullName;
-            client.Email = request.Email;
-            client.Phone = request.Phone;
-            client.Type = (ClientType)request.Type;
-            client.Inn = request.Inn;
-            client.Kpp = request.Kpp;
-            client.LegalAddress = request.LegalAddress;
-            client.ActualAddress = request.ActualAddress;
-            client.Comment = request.Comment;
+                var client = await _context.Clients.FindAsync(id);
+                if (client == null)
+                {
+                    Console.WriteLine($"Client {id} not found");
+                    return NotFound(new { message = "Клиент не найден" });
+                }
 
-            await _context.SaveChangesAsync();
+                Console.WriteLine($"Client found: {client.FullName}");
 
-            return Ok(new { message = "Клиент обновлён" });
+                // Обновляем поля с проверкой на null
+                client.FullName = request.FullName ?? client.FullName;
+                client.Email = request.Email ?? client.Email;
+                client.Phone = request.Phone ?? client.Phone;
+                client.Type = (ClientType)request.Type;
+                client.Inn = request.Inn ?? client.Inn;
+                client.Kpp = request.Kpp ?? client.Kpp;
+                client.LegalAddress = request.LegalAddress ?? client.LegalAddress;
+                client.ActualAddress = request.ActualAddress ?? client.ActualAddress;
+                client.Comment = request.Comment ?? client.Comment;
+
+                await _context.SaveChangesAsync();
+                Console.WriteLine($"Client {id} updated successfully");
+
+                return Ok(new { message = "Клиент обновлён" });
+            }
+            catch (DbUpdateException ex)
+            {
+                Console.WriteLine($"DB Error: {ex.InnerException?.Message ?? ex.Message}");
+                return StatusCode(500, new { message = $"Ошибка базы данных: {ex.InnerException?.Message ?? ex.Message}" });
+            }
+            catch (Exception ex)
+            {
+                Console.WriteLine($"Error: {ex.Message}");
+                return StatusCode(500, new { message = $"Ошибка: {ex.Message}" });
+            }
         }
 
         [HttpDelete("{id}")]
